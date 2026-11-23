@@ -1,0 +1,6 @@
+{
+  "name": "Tuulsi The Wedding House — Amreli",
+  "description": "Premium men's and kids' wedding outfits on rent in Amreli, Gujarat. Curated Sherwanis, Indo-Westerns, Jodhpuris, Koti-Kurtas, and Blazers with custom fitting and an AI Wedding Stylist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
