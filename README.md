@@ -88,6 +88,30 @@ APP_URL="http://localhost:3000"
    NODE_ENV=production npm start
    ```
 
+## Deploy to Cloudflare Workers
+
+Target Worker URL: `https://tuulsi-the-wedding-house-amreli.daqviro97.workers.dev`
+
+`wrangler.jsonc` and `worker/index.ts` are preconfigured to serve the built Vite SPA (`dist/`) via Cloudflare Workers Static Assets and handle `/api/health` and `/api/stylist` at the edge.
+
+1. **Authenticate Wrangler** (one-time)
+
+   ```bash
+   npx wrangler login
+   ```
+
+2. **Set your Gemini API key secret** (optional, enables the AI Wedding Stylist)
+
+   ```bash
+   npx wrangler secret put GEMINI_API_KEY
+   ```
+
+3. **Build and deploy**
+
+   ```bash
+   npm run deploy:cf
+   ```
+
 ## API Endpoints
 
 | Method | Path | Description |
